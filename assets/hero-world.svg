@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 820" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="title">
+<title>Original playful 3D-inspired driving world illustration</title>
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#C7D8FF"/><stop offset="1" stop-color="#F4E4FF"/></linearGradient>
+ <linearGradient id="grass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#B2EB9B"/><stop offset="1" stop-color="#81CA99"/></linearGradient>
+ <linearGradient id="tarmac" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5972A7"/><stop offset="1" stop-color="#273A75"/></linearGradient>
+ <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFCF73"/><stop offset=".5" stop-color="#FF7B55"/><stop offset="1" stop-color="#ED4A48"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#83D4FF"/><stop offset="1" stop-color="#3B59DE"/></linearGradient>
+ <linearGradient id="front" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#95B3FF"/><stop offset="1" stop-color="#4A6DDA"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="23"/></filter>
+</defs>
+<rect x="0" y="0" width="1000" height="820" rx="54" fill="url(#sky)"/>
+<circle cx="782" cy="160" r="107" fill="#FFEEB8" opacity=".85"/>
+<g fill="#fff" opacity=".8"><ellipse cx="200" cy="151" rx="58" ry="20"/><ellipse cx="240" cy="141" rx="53" ry="29"/><ellipse cx="281" cy="157" rx="60" ry="15"/><ellipse cx="680" cy="260" rx="47" ry="14"/><ellipse cx="723" cy="244" rx="49" ry="26"/><ellipse cx="767" cy="255" rx="52" ry="13"/></g>
+<path d="M0 441L160 299L315 423L482 275L633 416L812 318L1000 450v370H0" fill="#AFC4ED"/><path d="M0 502l178-137 132 144 189-153 199 177 149-130 153 123v294H0" fill="#8AA5D5"/>
+<ellipse cx="510" cy="692" rx="433" ry="91" fill="#273474" opacity=".20" filter="url(#shadow)"/>
+<!-- floating world foundation -->
+<path d="M87 565L465 372L904 555L520 772Z" fill="url(#grass)" stroke="#5CAD9F" stroke-width="11"/>
+<path d="M87 565L520 772v40L87 604Z" fill="#6C96B1"/>
+<path d="M520 772L904 555v40L520 812Z" fill="#517D9D"/>
+<!-- road swept across landscape -->
+<path d="M121 586L459 410C548 447 547 482 591 500L867 566L644 693C570 652 525 643 466 642Z" fill="url(#tarmac)" stroke="#93A4CD" stroke-width="11"/>
+<path d="M176 588L448 432C522 463 535 500 568 514L822 571L649 672" fill="none" stroke="#E8F0FF" stroke-width="6" stroke-dasharray="33 34" opacity=".85"/>
+<!-- scattered trees -->
+<g><path d="M239 466v44" stroke="#816A68" stroke-width="14"/><path d="M202 480l37-80 38 80z" fill="#4BAC89"/><path d="M211 455l28-77 32 77z" fill="#66CB9D"/><path d="M735 501v38" stroke="#816A68" stroke-width="12"/><path d="M703 510l32-73 35 73z" fill="#42A77E"/><path d="M710 486l25-66 30 66z" fill="#69C891"/></g>
+<!-- isometric small billboard -->
+<path d="M656 414v121" stroke="#4C63A2" stroke-width="10"/><path d="M588 373l139-20 6 83-145 18z" fill="#4355BD"/><path d="M601 381l112-15 4 57-118 14z" fill="#FBFCFF"/><text x="619" y="408" font-family="Arial, sans-serif" font-size="27" font-weight="900" fill="#3755DF">PLAY</text>
+<!-- foreground sports car stylized 3D -->
+<g transform="translate(325 485) rotate(-5 180 75)">
+ <ellipse cx="198" cy="166" rx="187" ry="34" fill="#1A2047" opacity=".23"/>
+ <path d="M32 112L77 66l82-24 128 17 70 43 18 40-30 21H53l-31-15z" fill="url(#orange)" stroke="#E65B46" stroke-width="7"/>
+ <path d="M95 68L157 48l122 16 44 37-114-12-128 12z" fill="#243C71"/>
+ <path d="M165 53l-17 38 64-3 9-28z" fill="#9BDAFF"/><path d="M232 62l-9 27 79 10-29-30z" fill="#84BBF9"/>
+ <path d="M31 110L123 114l69 28 182-1-23 18H65l-40-10z" fill="#FF994F"/>
+ <path d="M52 118l35 3-15 12H45zM330 118l29 8 6 12h-39z" fill="#F8F8EF"/>
+ <ellipse cx="98" cy="159" rx="37" ry="39" fill="#181E39"/><ellipse cx="98" cy="159" rx="17" ry="21" fill="#BFCBE8"/><ellipse cx="291" cy="157" rx="36" ry="39" fill="#181E39"/><ellipse cx="291" cy="157" rx="16" ry="20" fill="#BFCBE8"/>
+ <path d="M162 115h102" stroke="#F8CF70" stroke-width="8" stroke-linecap="round"/>
+</g>
+<!-- orange floating 3D accent chip -->
+<g transform="translate(98 245) rotate(-12)"><rect width="124" height="73" x="4" y="7" rx="24" fill="#263977" opacity=".22"/><rect width="124" height="73" rx="22" fill="#FDE9B5"/><circle cx="40" cy="35" r="11" fill="#FF895B"/><circle cx="82" cy="35" r="11" fill="#4E67F2"/><path d="M34 54h53" stroke="#606AC1" stroke-width="7" stroke-linecap="round"/></g>
+<!-- foreground message bubble -->
+<g transform="translate(731 88) rotate(8)"><rect width="154" height="74" rx="25" fill="#fff"/><path d="M43 72l-10 22 32-24" fill="#fff"/><path d="M36 37h81" stroke="#FC895D" stroke-width="11" stroke-linecap="round"/><circle cx="128" cy="38" r="7" fill="#D6F37C"/></g>
+</svg>

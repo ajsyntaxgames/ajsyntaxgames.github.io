@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <meta name="description" content="AJ Syntax — creative mobile game experiences, studio showcase and contact information.">
+  <meta name="theme-color" content="#f8f7f1">
+  <title>AJ Syntax — Mobile Game Studio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="AJ Syntax homepage"><img id="brandLogo" src="assets/logo.svg" alt="AJ Syntax mark"><span>AJ <strong>Syntax<span class="brand-period">.</span></strong></span></a>
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <a href="#games">Our Games</a><a href="#studio">The Studio</a><a href="#expertise">What We Do</a><a href="#contact">Contact</a>
+        <a class="nav-pill" href="mailto:anahstudio64@gmail.com" id="navEmail">Let's talk <span aria-hidden="true">↗</span></a>
+      </nav>
+      <button id="menuToggle" class="menu-toggle" aria-label="Open menu" aria-controls="mainNav" aria-expanded="false">☰</button>
+    </header>
+    <main id="top">
+      <section class="hero wrap">
+        <div class="hero-text">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> CREATIVE MOBILE GAME STUDIO <span class="eyebrow-star">✳</span></div>
+          <h1><span id="heroLine1">Ideas in motion.</span><br><em id="heroLine2">Play in every pixel.</em></h1>
+          <p id="heroDescription">A creative mobile game studio bringing playful ideas, striking worlds and interactive moments to the screen.</p>
+          <div class="hero-actions"><a href="#games" class="button button-blue">Explore our world <span>↗</span></a><a href="#studio" class="button button-white">Meet AJ Syntax <span>↓</span></a></div>
+          <div class="hero-meta"><span class="hero-meta-dot"></span> <span id="siteTagline">Making every tap feel like an adventure.</span></div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-image-shell"><img src="assets/hero-world.svg" alt="Original 3D-inspired driving world illustration" width="1000" height="820"></div>
+          <span class="visual-sticker sticker-top">PLAY <b>↗</b></span>
+          <span class="visual-sticker sticker-bottom">DESIGNED<br>TO DELIGHT <b>✦</b></span>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="AJ Syntax themes"><div>CREATE <span>✳</span> EXPLORE <span>✳</span> PLAY <span>✳</span> IMAGINE <span>✳</span> AJ SYNTAX <span>✳</span></div></section>
+
+      <section class="section wrap games-section" id="games">
+        <div class="section-top"><div><span class="section-number">01 / THE COLLECTION</span><h2>Made for <span>play.</span></h2></div><p>Every great game offers a new perspective. Discover our titles and what makes them worth exploring.</p></div>
+        <div class="game-toolbar" id="gameToolbar" hidden><div class="filter-buttons" id="gameFilters" aria-label="Filter games"></div><div class="game-count" id="gamesCount"></div></div>
+        <div id="gameGrid" class="game-grid"></div>
+        <div class="store-area"><a id="developerStoreLink" class="inline-link" target="_blank" rel="noopener noreferrer" href="#" hidden>View developer on Google Play <span>↗</span></a></div>
+        <div id="gamesEmpty" class="games-empty">
+          <div class="empty-illustration" aria-hidden="true"><div class="empty-orbit"></div><span class="empty-cube">AJ</span><i class="empty-spark s1">✳</i><i class="empty-spark s2">✦</i></div>
+          <div><span class="label-small">THE COLLECTION</span><h3>New worlds, <em>on the way.</em></h3><p>Our game collection is being curated. Get in touch to learn more about AJ Syntax.</p><a href="#contact" class="inline-link">Contact the studio <span>↗</span></a></div>
+        </div>
+      </section>
+
+      <section class="studio-section" id="studio"><div class="wrap studio-grid"><div class="studio-copy"><span class="section-number">02 / OUR STORY</span><h2 id="aboutHeading">Games begin<br>with a spark.</h2><p id="aboutText">AJ Syntax is a mobile game publishing identity with a focus on creative gameplay and enjoyable experiences. Explore our portfolio as new titles are added.</p><a href="mailto:anahstudio64@gmail.com" id="aboutContact" class="inline-link">Start a conversation <span>↗</span></a></div><div class="studio-art"><span class="studio-art-circle"></span><div class="studio-monogram">AJ<span>↗</span></div><div class="studio-side-note">DIGITAL WORLDS<br>EVERYDAY PLAY</div></div></div></section>
+
+      <section class="section wrap" id="expertise"><div class="section-top"><div><span class="section-number">03 / WHAT MOVES US</span><h2>Behind every <span>tap.</span></h2></div><p>Ideas, craft and a player-first point of view come together in our approach to mobile entertainment.</p></div><div id="strengthGrid" class="strength-grid"></div></section>
+
+      <section class="contact-section wrap" id="contact"><div class="contact-card"><div class="contact-top"><span>04 / SAY HELLO</span><span class="contact-asterisk">✳</span></div><h2>Let's make <em>something</em><br>worth playing.</h2><p>Game questions, business ideas or a simple hello — we're one message away.</p><div class="contact-actions"><a id="contactEmail" href="mailto:anahstudio64@gmail.com" class="contact-email">anahstudio64@gmail.com <span>↗</span></a></div><div class="social-links" id="socialLinks"></div><div class="contact-watermark">AJ</div></div></section>
+    </main>
+    <footer class="site-footer wrap"><a href="#top" class="footer-brand"><img src="assets/logo.svg" alt=""><span>AJ Syntax</span></a><div class="footer-links"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="#games">Our Games</a></div><span class="copyright" id="copyright">© AJ Syntax. All rights reserved.</span></footer>
+  </div>
+  <div class="modal" id="gameModal" role="dialog" aria-modal="true" aria-label="Game details" hidden><div class="modal-overlay" data-close="1"></div><div class="modal-panel"><button class="modal-close" aria-label="Close game details" data-close="1">×</button><div id="modalBody"></div></div></div>
+  <script src="content.js"></script><script src="script.js"></script>
+</body>
+</html>
